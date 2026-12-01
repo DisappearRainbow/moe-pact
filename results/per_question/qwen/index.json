@@ -1,0 +1,42 @@
+{
+  "humaneval_strict": {
+    "none": "humaneval_strict__none.json",
+    "m": "humaneval_strict__m.json",
+    "c": "humaneval_strict__c.json",
+    "r": "humaneval_strict__r.json",
+    "mc": "humaneval_strict__mc.json",
+    "mr": "humaneval_strict__mr.json",
+    "cr": "humaneval_strict__cr.json",
+    "mcr": "humaneval_strict__mcr.json"
+  },
+  "humaneval_stop": {
+    "none": "humaneval_stop__none.json",
+    "m": "humaneval_stop__m.json",
+    "c": "humaneval_stop__c.json",
+    "r": "humaneval_stop__r.json",
+    "mc": "humaneval_stop__mc.json",
+    "mr": "humaneval_stop__mr.json",
+    "cr": "humaneval_stop__cr.json",
+    "mcr": "humaneval_stop__mcr.json"
+  },
+  "mbpp": {
+    "none": "mbpp__none.json",
+    "m": "mbpp__m.json",
+    "c": "mbpp__c.json",
+    "r": "mbpp__r.json",
+    "mc": "mbpp__mc.json",
+    "mr": "mbpp__mr.json",
+    "cr": "mbpp__cr.json",
+    "mcr": "mbpp__mcr.json"
+  },
+  "gsm8k": {
+    "none": "gsm8k__none.json",
+    "m": "gsm8k__m.json",
+    "c": "gsm8k__c.json",
+    "r": "gsm8k__r.json",
+    "mc": "gsm8k__mc.json",
+    "mr": "gsm8k__mr.json",
+    "cr": "gsm8k__cr.json",
+    "mcr": "gsm8k__mcr.json"
+  }
+}
